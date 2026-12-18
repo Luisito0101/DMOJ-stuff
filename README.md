@@ -1,1 +1,1 @@
-# DMOJ-stuff
+Hi! I'm a competitive programmer. I usually use DMOJ to solve problems and improve at what I do. In this repository, I'll put things that may be useful for people who are just starting on the platform. I suppose that's all.
